@@ -47,7 +47,6 @@ Since the size of some of the file are too large so, I am hereby attaching the g
 ![2](https://user-images.githubusercontent.com/52822987/119609515-57b4f600-be15-11eb-9d22-cde9d1ab1786.JPG)
 
 
-![4](https://user-images.githubusercontent.com/52822987/119609609-7d41ff80-be15-11eb-9c56-51ebeaa8222e.JPG)
 
 
 
