@@ -21,7 +21,7 @@ Facial expressions are the visible manifestation of the affective state,cognitiv
 11. Recognise Image.py : Use preloaded picture (test.jpg) and generate prediction (output_test.jpg).
 12. Recognise Video Emoticon (Live WebCam) : Uses live web-camera to predict the expression.
 
-Since the size of some of the file are too large so, I am hereby attaching the google drive link : https://drive.google.com/drive/folders/1pDJr9YtH4uI5sxnHZ-0JbozDjL8mk6RZ?usp=sharing
+
 
 # Implementation
 
